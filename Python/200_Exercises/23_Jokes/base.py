@@ -25,6 +25,6 @@ for stella in range(ian):
         print(joke["joke"])
     else:
         print(joke["setup"])
-        print(joke["deliver"])    
+        print(joke["deliver"])     
 
 
