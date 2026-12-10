@@ -1,3 +1,99 @@
 {
-    
+    "intents": [
+        {
+            "tag": "greeting",
+            "patterns": ["hi", "whats up?", "hello", "hey", "greetings", "good morning", "good evening"],
+            "responses": ["Hello!", "Hi there!", "Greetings! How can I assist you today?", "Hey! What can I do for you?", 
+            "What would you like to know about the Adopt Me Christmas events?", 
+            "Is there something you would like to know about the Adopt Me Christmas updates?", 
+            "Is there anything you would like to learn about the Adopt Me Christmas updates?"]
+        },
+        {
+            "tag": "goodbye",
+            "patterns": ["Bye", "See you later", "Goodbye"],
+            "responses": ["Goodbye!", "See you later!", "Have a great day!", "Take care!", "Hope to see you again soon!", 
+            "Hope you are pleased with the information given to you!", "Have a great day!"]
+        },
+        {
+            "tag": "thanks",
+            "patterns": ["Thanks", "Thank you", "I appreciate it", "Ok", "Alright", "Sure", "Okay", "That's great", "Thats wonderful", 
+                        "That's awesome", "That's amazing", "That's fantastic", "That's incredible", "That's unbelievable", "Whatever", 
+                        "That's perfect", "That's excellent", "That's wonderful", "That's amazing", "That's fantastic", 
+                        "That's incredible", "That's unbelievable", "Whatever", "That's fine", "That's good", "That's perfect"],
+            "responses": ["You're welcome!", "No problem!", "Anytime!", "Absolutely!", 
+                        "Of course!", "Glad I could help!", "Happy to assist!", "No worries!", "It was my pleasure!",
+                        "I'm here to help!", "Anytime you need assistance, I'm here!", "I'm glad I could be of help!", 
+                        "Please let me know anytime you need assistance!"]
+        },
+        {
+            "tag": "What is the Adopt Me Christmas update?",
+                "patterns": ["What is the Christmas update?", "Tell me about the Christmas update", 
+                            "What are the Christmas updates?", "What is the Adopt Me Christmas update about?"],
+                "responses": ["The Christmas update includes new decorations, festive items, and special events for the holiday season.", 
+                            "The Christmas update brings exciting changes with holiday-themed content and activities.", 
+                            "The Christmas update features a variety of festive elements and seasonal events.", 
+                            "It is about celebrating the holiday season with new content and activities.", 
+                            "The Christmas Update relases new festive pets, pet waer and in game minigames that can only be played in the year you join. The games, pet wear, items, and pets do not repeat. Whether that is the 2022 or 2026 update you are curious about. Would you like to know more about the yearly Christmas update?"]
+        },
+        {
+            "tag": "What are the pets in the Adopt Me Christmas updates?",
+            "patterns": ["What are the pets in the Christmas updates?", "Tell me about the Christmas pets", 
+                        "What pets are in the Christmas update?", "What are the pet in Christmas events?", 
+                        "What pets are in the Adopt Me Christmas update?"],
+            "responses": ["The Christmas update includes a variety of festive pets that can only be obtained during the holiday season.", 
+                        "There are special holiday-themed pets available in the Christmas update.", "The Christmas update features unique pets that reflect the festive spirit.", "It depends on what year you are looking for. The pets in the 2022 Christmas update are different from the pets in the 2023 Christmas update. Would you like to know about the pets in a specific year's Christmas update?", 
+                        "The pets in the Adopt Me Christmas updates vary each year, with new and exclusive pets being introduced annually. Would you like to know about the pets from a specific year's Christmas update?", 
+                        "The pets are: Reindeer, Snowman, Elf, Gingerbread, Christmas Tree, and Santa Claus. Polar Bear, Penguin, Snow Leopard, Nutcracker, and Christmas Elf. Arctic Fox, Yeti, Christmas Pudding, Candy Cane, and Christmas Angel. Snow Owl, Reindeer Calf, Christmas Penguin, Holiday Bunny, and Christmas Elf. Extra: Frost Dragon, Ice Phoenix, Christmas Unicorn, Holiday Cat, and Christmas Dog. 2026: Strawberry Shortcake Hatchlings, clockwork mouse, Teddy bear friend, Ezo flying squirel. 2017: Christmas Doge Rattle, Christmas Cat Rattle, Candy Cane, snowboards, and the Rocket Sled. The start of the Daily Login's that are now removed from the game", 
+                        "All the pets contained in the Adopt Me Christmas updates are unique to each year and cannot be obtained outside of the holiday season. Would you like to know more about the pets from a specific year's Christmas update?"]
+        },
+        {
+            "tag": "What are all the pet wears in the Adopt Me Christmas updates?",
+            "patterns": ["What are the pet wears in the Christmas updates?", "Tell me about the Christmas pet wears", 
+                        "What pet wears are in the Christmas update?"],
+            "responses": ["The Christmas update includes a variety of festive pet wears that can only be obtained during the holiday season.", 
+                        "There are special holiday-themed pet wears available in the Christmas update.", "The Christmas update features unique pet wears that reflect the festive spirit.", "It depends on what year you are looking for. The pet wears in the 2022 Christmas update are different from the pet wears in the 2023 Christmas update. Would you like to know about the pet wears in a specific year's Christmas update?", 
+                        "The pet wears in the Adopt Me Christmas updates vary each year, with new and exclusive pet wears being introduced annually. Would you like to know about the pet wears from a specific year's Christmas update?", 
+                        "The pet wears are: Santa Hat, Elf Hat, Reindeer Antlers, Snowman Hat, Gingerbread Hat, Christmas Tree Hat, and Candy Cane Hat. The Santa Suit, Elf Outfit, Reindeer Costume, Snowman Costume, Gingerbread Costume, Christmas Tree Costume, and Candy Cane Costume. Santa's Sleigh Outfit, Elf's Workshop Outfit, Reindeer's Winter Outfit, Snowman's Winter Outfit, Gingerbread Man's Winter Outfit, Christmas Tree's Winter Outfit, and Candy Cane's Winter Outfit. Santa's Workshop Outfit, Elf's Winter Outfit, Reindeer's Christmas Outfit, Snowman's Christmas Outfit, Gingerbread Man's Christmas Outfit, Christmas Tree's Christmas Outfit, and Candy Cane's Christmas Outfit. Santa's Sleigh Ride Outfit, Elf's Holiday Outfit, Reindeer's Holiday Outfit, Snowman's Holiday Outfit, Gingerbread Man's Holiday Outfit, Christmas Tree's Holiday Outfit, and Candy Cane's Holiday Outfit."]
+        },
+        {
+            "tag": "When did the Adopt Me Christmas updates start?",
+            "patterns": ["When did the Christmas updates start?", "What year did the Christmas updates start?", 
+                        "Chrsitmas update start", "2017 Adopt Me Christmas update", "When did the Adopt Me Christmas updates begin?", 
+                        "What year did the Adopt Me Christmas updates begin?", "2017 Christmas"],
+            "responses": ["The Adopt Me Christmas updates started in 2017.", "The Christmas updates began in 2017.", 
+                        "The first Christmas update was released in 2017."]
+        },
+        {
+            "tag": "What was in the 2018 Adopt Me Christmas update?",
+            "patterns": ["What was in the 2018 Christmas update?", "Tell me about the 2018 Christmas update.", "2018 Christmas", 
+                        "2018 Adopt Me Christmas update", "What was included in the 2018 Adopt Me Christmas update?", 
+                        "What were the features of the 2018 Adopt Me Christmas update?", "What new content was added in the 2018 Adopt Me Christmas update?"],
+            "responses": ["The 2018 Adopt Me Christmas update included festive pets and decorations for the holiday season. It included holiday-themed items for the household and special events.", 
+                        "The 2018 Christmas update featured special holiday-themed content for players to enjoy. It included holiday-themed items for the household and special events."]
+        },
+        {
+            "tag": "2019 Adopt Me Christmas update",
+            "patterns": ["What was in the 2019 Christmas update?", "Tell me about the 2019 Christmas update.", "2019 Christmas", 
+                        "2019 Adopt Me Christmas update", "What was included in the 2019 Adopt Me Christmas update?", 
+                        "What were the features of the 2019 Adopt Me Christmas update?", "What new content was added in the 2019 Adopt Me Christmas update?"],
+            "responses": ["The 2019 Adopt Me Christmas update included festive pets and decorations for the holiday season. It included holiday-themed items for the household and special events. The pets included the Arctic Reindeer, Arctic Fox, Polar Bear, Swan, Wolf, and Robin, plus the Frost Dragon inside the Christmas Egg.", 
+                        "The 2019 Christmas update featured special holiday-themed content for players to enjoy. It included holiday-themed items for the household and special events. The pets included the Arctic Reindeer, Arctic Fox, Polar Bear, Swan, Wolf, and Robin, plus the Frost Dragon inside the Christmas Egg."]
+        },
+        {
+            "tag": "2020 Adopt Me Christmas update",
+            "patterns": ["What was in the 2020 Christmas update?", "Tell me about the 2020 Christmas update.", "2020 Christmas", 
+                        "2020 Adopt Me Christmas update", "What was included in the 2020 Adopt Me Christmas update?", 
+                        "What were the features of the 2020 Adopt Me Christmas update?", "What new content was added in the 2020 Adopt Me Christmas update?"],
+            "responses": ["The 2020 Adopt Me Christmas update included festive pets and decorations for the holiday season. It included holiday-themed items for the household and special events. Frost Fury\tLegendary\t800 Robux Snow Owl\tLegendary\t10K Gingerbread Yeti\tUltra-Rare\t6,000 Gingerbread Lynx\tRare\t4k Gingerbread Musk Ox\tRare\t3.5k Gingerbread Snowman\tUncommon\t2k Gingerbread", 
+                        "The 2020 Christmas update featured special holiday-themed content for players to enjoy. It included holiday-themed items for the household and special events. Frost Fury\tLegendary\t800 Robux Snow Owl\tLegendary\t10K Gingerbread Yeti\tUltra-Rare\t6,000 Gingerbread Lynx\tRare\t4k Gingerbread Musk Ox\tRare\t3.5k Gingerbread Snowman\tUncommon\t2k Gingerbread."]
+        },
+        {
+            "tag": "noanswer",
+            "patterns": [],
+            "responses": ["I'm not sure how to respond to that.", "Can you please rephrase?", "I don't understand.", 
+                        "Please ask a question so I can assist you better.", "I'm here to help, but I need more information.", 
+                        "Could you clarify your question?", 
+                        "Please let me know what questions you have About the Adopt Me Christmas update so I can assist you."]
+        }
+    ]
 }
