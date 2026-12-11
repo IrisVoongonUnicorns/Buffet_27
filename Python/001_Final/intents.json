@@ -88,8 +88,34 @@
                         "The 2020 Christmas update featured special holiday-themed content for players to enjoy. It included holiday-themed items for the household and special events. Frost Fury\tLegendary\t800 Robux Snow Owl\tLegendary\t10K Gingerbread Yeti\tUltra-Rare\t6,000 Gingerbread Lynx\tRare\t4k Gingerbread Musk Ox\tRare\t3.5k Gingerbread Snowman\tUncommon\t2k Gingerbread."]
         },
         {
-            "tag": "noanswer",
-            "patterns": [],
+            "tag": "2021 Adopt Me Christmas update",
+            "patterns": ["What was in the 2021 Christmas update?", "Tell me about the 2021 Christmas update.", "2021 Christmas",
+                        "2021 Adopt Me Christmas update", "What was included in the 2021 Adopt Me Christmas update?",
+                        "What were the features of the 2021 Adopt Me Christmas update?", 
+                        "What new content was added in the 2021 Adopt Me Christmas update?"],
+            "responses": ["The 2021 Adopt Me Christmas update included festive pets and decorations for the holiday season. It included holiday-themed items for the household and special events. The pets included: Ice Golem Legendary 1k Robux, Golden Walrus Legendary Walrus Box- 4% chance; 15,000 Gingerbread per box, Puffin Ultra-Rare 120k Gingerbread, St Bernard Ultra-Rare 2021 Advent Calendar- Free reward on Day 25, Husky\tRare 40k Gingerbread, Summer Walrus\tRare, Walrus Box- 26% chance; 15,000 Gingerbread per box, Snow Leopard\tUncommon 10,000 Gingerbread, Walrus\tCommon\tWalrus Box- 70% chance; 15k Gingerbread per box.", 
+                        "The 2021 Christmas update featured special holiday-themed content for players to enjoy. It included holiday-themed items for the household and special events. The pets included : Ice Golem Legendary 1k Robux, Golden Walrus Legendary Walrus Box- 4% chance; 15,000 Gingerbread per box, Puffin Ultra-Rare 120k Gingerbread, St Bernard Ultra-Rare 2021 Advent Calendar- Free reward on Day 25, Husky\tRare 40k Gingerbread, Summer Walrus\tRare, Walrus Box- 26% chance; 15,000 Gingerbread per box, Snow Leopard\tUncommon 10,000 Gingerbread, Walrus\tCommon\tWalrus Box- 70% chance; 15k Gingerbread per box."]
+        },
+        {
+            "tag": "2022 Adopt Me Christmas update",
+            "patterns": ["What was in the 2022 Christmas update?", "Tell me about the 2022 Christmas update.", "2022 Christmas",
+                        "2022 Adopt Me Christmas update", "What was included in the 2022 Adopt Me Christmas update?",
+                        "What were the features of the 2022 Adopt Me Christmas update?", 
+                        "What new content was added in the 2022 Adopt Me Christmas update?"],
+            "responses": ["The 2022 Adopt Me Christmas update included festive pets and decorations for the holiday season. It included holiday-themed items for the household and special events. The pets included: Strawberry Shortcake Bat Dragon\tLegendary\t1k Robux (Week 1), Ice Moth Dragon Legendary 120k Gingerbread (Week 1), Shetland Pony Light Brown Legendary Pony Box (2.5% chance; 14k Gingerbread per box, Week 2), Shetland Pony White\tUltra-Rare\tPony Box (10% chance; 14,000 Gingerbread per box, Week 2), Snowball Pet Ultra-Rare\t99 Robux (Week 3), Ram\tUltra-Rare 50k Gingerbread (Week 4), Ice Wolf Ultra-Rare 490 Robux (Week 4), Woolly Rhino Ultra-Rare\t80,000 Gingerbread (Week 5), Gingerbread Reindeer Ultra-Rare\t2022 Advent Calendar (Free reward on Day 25), Irish Elk Rare 35k Gingerbread (Week 1), Sheetland Pony Dark Brown\tRare Pony Box (87.5% chance; 14k Gingerbread per box, Week 2), Steppe Lion\tRare\t25,000 Gingerbread (Week 3), Ermine\tUncommon\t9,000 Gingerbread (Week 1).", 
+                        "The 2022 Christmas update featured special holiday-themed content for players to enjoy. It included holiday-themed items for the household and special events. The pets included : Strawberry Shortcake Bat Dragon\tLegendary\t1k Robux (Week 1), Ice Moth Dragon Legendary 120k Gingerbread (Week 1), Shetland Pony Light Brown Legendary Pony Box (2.5% chance; 14k Gingerbread per box, Week 2), Shetland Pony White\tUltra-Rare\tPony Box (10% chance; 14,000 Gingerbread per box, Week 2), Snowball Pet Ultra-Rare\t99 Robux (Week 3), Ram\tUltra-Rare 50k Gingerbread (Week 4), Ice Wolf Ultra-Rare 490 Robux (Week 4), Woolly Rhino Ultra-Rare\t80,000 Gingerbread (Week 5), Gingerbread Reindeer Ultra-Rare\t2022 Advent Calendar (Free reward on Day 25), Irish Elk Rare 35k Gingerbread (Week 1), Sheetland Pony Dark Brown\tRare Pony Box (87.5% chance; 14k Gingerbread per box, Week 2), Steppe Lion\tRare\t25,000 Gingerbread (Week 3), Ermine\tUncommon\t9,000 Gingerbread (Week 1)."]
+        },
+        {
+            "tag": "2023 Adopt Me Christmas update",
+            "patterns": ["What was in the 2023 Christmas update?", "Tell me about the 2023 Christmas update.", "2023 Christmas",
+                        "2023 Adopt Me Christmas update", "What was included in the 2023 Adopt Me Christmas update?",
+                        "What were the features of the 2023 Adopt Me Christmas update?", 
+                        "What new content was added in the 2023 Adopt Me Christmas update?"],
+            "responses": [""]
+        },
+        {
+            "tag": "no answer",
+            "patterns": [" ", "", "?", "??", "???", "????", "?????", "??????", "!", "!!!!!!!!", "!!!", "!!"],
             "responses": ["I'm not sure how to respond to that.", "Can you please rephrase?", "I don't understand.", 
                         "Please ask a question so I can assist you better.", "I'm here to help, but I need more information.", 
                         "Could you clarify your question?", 
